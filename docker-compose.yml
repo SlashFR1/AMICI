@@ -13,7 +13,7 @@ services:
     environment:
       # 1. Clé API Google Gemini (dans .env)
       - GOOGLE_API_KEY=${GOOGLE_API_KEY:-}
-      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-2.5-flash}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.5-flash-lite}
 
       # 2. Clé API OpenRouteService (optionnelle : sans clé, fallback OSRM/démo automatique)
       - ORS_API_KEY=${ORS_API_KEY:-}

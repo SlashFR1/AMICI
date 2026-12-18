@@ -1,0 +1,77 @@
+{
+  "queries": 2000,
+  "users": 400,
+  "candidates_per_query": 6,
+  "city": "lyon",
+  "engine": "demo",
+  "seed": 42,
+  "rows": 12794,
+  "weights": {
+    "distance": 1.0,
+    "dplus": 1.5,
+    "nature": 1.2,
+    "turns": 0.3,
+    "start_over": 1.0,
+    "start": 0.2,
+    "not_loop": 2.0,
+    "terrain": 0.8,
+    "catalog": 1.0,
+    "noise": 0.3
+  },
+  "catalog_routes": 5,
+  "queries_with_catalog_candidate": 0.279,
+  "catalog_chosen_rate": 0.0034,
+  "reject_all_below": -1.5,
+  "niveaux": {
+    "debutant": [
+      [
+        3,
+        5,
+        6,
+        8
+      ],
+      6.0,
+      2.0
+    ],
+    "intermediaire": [
+      [
+        5,
+        8,
+        10,
+        12,
+        15
+      ],
+      12.0,
+      4.0
+    ],
+    "confirme": [
+      [
+        10,
+        12,
+        15,
+        18,
+        21
+      ],
+      25.0,
+      8.0
+    ]
+  },
+  "feature_names": [
+    "distance_km",
+    "dist_error_rel",
+    "dplus_m",
+    "dplus_per_km",
+    "nature_share",
+    "turns_per_km",
+    "start_offset_km",
+    "start_is_user",
+    "start_is_nature",
+    "start_is_sport",
+    "start_is_acces",
+    "loop_closed",
+    "is_catalog",
+    "terrain_match"
+  ],
+  "baseline_heuristic_top1": 0.3117,
+  "reject_all_rate": 0.129
+}

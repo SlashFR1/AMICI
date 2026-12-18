@@ -2,20 +2,14 @@
 # @brief Dépendances Python pour le backend AMICI (Gateway IA + Moteur d'Itinéraires & GPX)
 # @version 3.0.0
 
-# --- Serveur API & Validation ---
-fastapi>=0.115.0,<1.0.0
-uvicorn[standard]>=0.32.0,<1.0.0
-pydantic>=2.9.0,<3.0.0
-python-multipart>=0.0.12
-python-dotenv>=1.0.1
-
-# --- Client HTTP (OpenRouteService, OSRM, Open-Meteo, Ollama) ---
-requests>=2.32.3,<3.0.0
-
-# --- IA Cloud (Google Gemini) ---
-google-generativeai>=0.8.3,<1.0.0
-
-# --- Analyse de sentiment locale (DistilBERT - endpoint /analyse) ---
-transformers>=4.45.0,<5.0.0
-torch>=2.4.0,<3.0.0
-sentencepiece>=0.2.0
+sentencepiece
+fastapi
+uvicorn
+pydantic
+transformers
+torch
+requests
+google-generativeai
+python-multipart
+python-dotenv
+scikit-learn
